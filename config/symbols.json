@@ -1,0 +1,27 @@
+{
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "BNBUSDT",
+    "XRPUSDT",
+    "DOGEUSDT",
+    "ADAUSDT",
+    "AVAXUSDT",
+    "LINKUSDT",
+    "DOTUSDT"
+  ],
+  "timeframes": {
+    "context": [
+      "1w",
+      "1d"
+    ],
+    "precision": [
+      "5m"
+    ],
+    "signal": [
+      "1h",
+      "15m"
+    ]
+  }
+}

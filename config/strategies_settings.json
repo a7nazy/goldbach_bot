@@ -1,0 +1,56 @@
+{
+  "equilibrium": {
+    "alert_telegram": true,
+    "detect": true,
+    "log": true,
+    "trade_auto": true
+  },
+  "gb_breaker": {
+    "alert_telegram": true,
+    "detect": true,
+    "log": true,
+    "trade_auto": false
+  },
+  "gb_einstein": {
+    "alert_telegram": true,
+    "detect": true,
+    "log": true,
+    "trade_auto": false
+  },
+  "gb_fvg": {
+    "alert_telegram": true,
+    "detect": true,
+    "log": true,
+    "trade_auto": false
+  },
+  "gb_ob": {
+    "alert_telegram": true,
+    "detect": true,
+    "log": true,
+    "trade_auto": false
+  },
+  "hippo": {
+    "alert_telegram": true,
+    "detect": true,
+    "log": true,
+    "trade_auto": false
+  },
+  "look_back": {
+    "alert_telegram": true,
+    "detect": true,
+    "log": true,
+    "trade_auto": false
+  },
+  "my_personal": {
+    "alert_telegram": true,
+    "detect": true,
+    "log": true,
+    "trade_auto": true
+  },
+  "osok": {
+    "alert_telegram": true,
+    "detect": true,
+    "log": true,
+    "trade_auto": false
+  }
+}

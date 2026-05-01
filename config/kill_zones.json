@@ -1,0 +1,59 @@
+{
+  "kill_zones": {
+    "asian": {
+      "end_utc": "04:00",
+      "start_utc": "00:00"
+    },
+    "london": {
+      "end_utc": "11:00",
+      "start_utc": "07:00"
+    },
+    "new_york": {
+      "end_utc": "17:00",
+      "start_utc": "13:00"
+    }
+  },
+  "scan_interval_seconds": 300,
+  "strategy_sessions": {
+    "equilibrium": [
+      "london",
+      "new_york",
+      "asian"
+    ],
+    "gb_breaker": [
+      "london",
+      "new_york"
+    ],
+    "gb_einstein": [
+      "london",
+      "new_york"
+    ],
+    "gb_fvg": [
+      "london",
+      "new_york"
+    ],
+    "gb_ob": [
+      "london",
+      "new_york"
+    ],
+    "hippo": [
+      "london",
+      "new_york"
+    ],
+    "look_back": [
+      "london",
+      "new_york",
+      "asian"
+    ],
+    "my_personal": [
+      "london",
+      "new_york",
+      "asian"
+    ],
+    "osok": [
+      "london",
+      "new_york"
+    ]
+  },
+  "wake_before_kz_minutes": 5
+}

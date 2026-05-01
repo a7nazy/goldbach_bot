@@ -1,0 +1,15 @@
+{
+  "api_request_delay_ms": 200,
+  "balance_read_mode": "before_each_trade",
+  "capital_risk_percent": 2,
+  "default_leverage": 10,
+  "lock_file_path": "bot.lock",
+  "max_open_trades": 3,
+  "monitor_mode_if_no_binance": true,
+  "prevent_duplicate_symbol": true,
+  "retry_delay_seconds": 5,
+  "retry_max_attempts": 3,
+  "retry_on_network_error": true,
+  "telegram_chat_id": "REPLACE_THIS_ENTIRE_TEXT_WITH_YOUR_CHAT_ID",
+  "telegram_token": "REPLACE_THIS_ENTIRE_TEXT_WITH_YOUR_TELEGRAM_BOT_TOKEN"
+}
